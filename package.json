@@ -1,0 +1,40 @@
+{
+  "name": "buscacpf",
+  "version": "1.0.0",
+  "description": "Ferramenta CLI para buscar informações públicas de CPF no Portal da Transparência",
+  "main": "buscar_cpf.js",
+  "bin": {
+    "buscacpf": "buscar_cpf.js"
+  },
+  "scripts": {
+    "test": "node buscar_cpf.js"
+  },
+  "keywords": [
+    "cpf",
+    "transparencia",
+    "governo",
+    "brasil",
+    "scraping",
+    "public-data"
+  ],
+  "author": {
+    "name": "Osvaldo J. Filho",
+    "url": "https://github.com/ojaneri",
+    "email": "janeri@gmail.com"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ojaneri/BuscaCpf.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ojaneri/BuscaCpf/issues"
+  },
+  "homepage": "https://github.com/ojaneri/BuscaCpf#readme",
+  "dependencies": {
+    "puppeteer": "^21.0.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

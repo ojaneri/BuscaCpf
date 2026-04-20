@@ -1,0 +1,58 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1776690925964,
+  "projectRoot": "/var/www/html/perito.digital/cpf/BuscaCpf",
+  "techStack": {
+    "languages": [
+      {
+        "name": "JavaScript/TypeScript",
+        "version": ">=14.0.0",
+        "confidence": "high",
+        "markers": [
+          "package.json"
+        ]
+      }
+    ],
+    "frameworks": [],
+    "packageManager": "npm",
+    "runtime": "Node.js 14.0.0"
+  },
+  "build": {
+    "buildCommand": null,
+    "testCommand": "npm test",
+    "lintCommand": null,
+    "devCommand": null,
+    "scripts": {
+      "test": "node buscar_cpf.js"
+    }
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": null
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [],
+    "gitBranches": null
+  },
+  "customNotes": [],
+  "directoryMap": {
+    "BuscaCpf": {
+      "path": "BuscaCpf",
+      "purpose": null,
+      "fileCount": 5,
+      "lastAccessed": 1776690925944,
+      "keyFiles": [
+        "LICENSE",
+        "README.md",
+        "buscar_cpf.js",
+        "package.json"
+      ]
+    }
+  },
+  "hotPaths": [],
+  "userDirectives": []
+}
